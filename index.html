@@ -1,129 +1,233 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="ca">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kripta | Auditorías de seguridad</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
-<style>
-:root{--paper:#eef1f4;--ink:#14202b;--teal:#0f6b6b;--brass:#b58b2a;--white:#fff;--muted:#53626f}
-@media(prefers-color-scheme:dark){:root{--paper:#0f1a22;--ink:#e8edf1;--teal:#4fc0b8;--brass:#d9b25a;--white:#16252f;--muted:#9aacb8}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:Manrope,system-ui,sans-serif;line-height:1.6}
-header{display:flex;justify-content:space-between;align-items:center;padding:20px 6vw;border-bottom:1px solid color-mix(in srgb,var(--ink) 15%,transparent)}
-.logo{font-family:"Instrument Serif",Georgia,serif;font-size:1.9rem;letter-spacing:.02em}
-nav a{margin-left:24px;color:var(--ink);text-decoration:none;font-weight:600;font-size:.95rem}
-nav a:hover,nav a:focus-visible{color:var(--teal)}
-.hero{padding:12vh 6vw 10vh;max-width:1100px}
-.hero h1{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(2.6rem,7vw,5.2rem);line-height:1.02;margin:0 0 24px}
-.cipher{font-variant-ligatures:none;color:var(--teal)}
-.hero p{max-width:56ch;color:var(--muted);font-size:1.1rem}
-.btn{display:inline-block;margin-top:20px;padding:14px 26px;background:var(--ink);color:var(--paper);font-weight:800;text-decoration:none;border-radius:2px}
-.btn:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
-section{padding:8vh 6vw;max-width:1100px}
-h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:2.4rem;margin:0 0 28px}
-.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0;border-top:2px solid var(--ink)}
-.services div{padding:24px 24px 24px 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 20%,transparent)}
-.services h3{margin:0 0 6px;font-size:1.1rem}
-.services p{margin:0;color:var(--muted)}
-.clients{background:var(--white);max-width:none;padding:8vh 6vw}
-.clients table{border-collapse:collapse;width:100%;max-width:900px}
-.clients th,.clients td{text-align:left;padding:10px 12px;border-bottom:1px solid color-mix(in srgb,var(--ink) 15%,transparent)}
-.clients th{color:var(--muted);font-weight:600;font-size:.9rem}
-form{display:grid;gap:14px;max-width:460px}
-label{font-weight:600;font-size:.95rem}
-input,textarea{width:100%;padding:12px;border:1px solid color-mix(in srgb,var(--ink) 35%,transparent);background:var(--white);color:var(--ink);font:inherit;border-radius:2px}
-input:focus-visible,textarea:focus-visible{outline:3px solid var(--brass);outline-offset:1px}
-#msg{color:var(--teal);font-weight:600;min-height:1.5em}
-footer{padding:30px 6vw;color:var(--muted);font-size:.9rem;border-top:1px solid color-mix(in srgb,var(--ink) 15%,transparent)}
-.demo{background:var(--brass);color:#14202b;text-align:center;padding:6px;font-size:.85rem;font-weight:600}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kripta · Auditories de ciberseguretat amb hacking ètic</title>
+  <meta name="description"
+    content="Projecte intermodular d'hacking ètic: auditories de ciberseguretat amb atacs controlats per reforçar les defenses dels clients.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-<div class="demo">Web ficticia con fines educativos. Todos los datos, claves y usuarios son inventados.</div>
 
-<!-- TODO: quitar antes de publicar
-     Panel interno: /admin/login.html
-     Usuario de pruebas: admin@kripta.test / Kripta2024!
-     Backup de clientes: /backup/clientes.csv
-     Config de claves: /js/config.js
--->
+  <header class="nav">
+    <a class="brand" href="#inici"><span class="brand-mark" aria-hidden="true"></span>Kripta</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav id="menu" class="menu">
+      <a href="#projecte">De què va</a>
+      <a href="#apres">Què he après</a>
+      <a href="#futur">Què puc aprendre</a>
+      <a href="#equip" class="menu-cta">Qui som</a>
+    </nav>
+  </header>
 
-<header>
-  <div class="logo">Kripta</div>
-  <nav>
-    <a href="#servicios">Servicios</a>
-    <a href="#clientes">Clientes</a>
-    <a href="#contacto">Contacto</a>
-    <a href="admin/login.html">Acceso interno</a>
-  </nav>
-</header>
+  <main>
+    <!-- INICI -->
+    <section id="inici" class="hero">
+      <div class="hero-text">
+        <h1>Ataquem la teva web<br>abans que ho faci algú altre.</h1>
+        <p>Som una empresa d'auditories de ciberseguretat. Fem atacs de força bruta controlats, amb permís i amb límits,
+          per trobar els punts febles dels nostres clients i ajudar-los a tancar-los.</p>
+        <div class="hero-actions">
+          <a class="btn btn-main" href="#projecte">Descobreix el projecte</a>
+          <a class="btn btn-ghost" href="#apres">Què he après</a>
+        </div>
+      </div>
 
-<main>
-  <div class="hero">
-    <h1>Si no lo auditas tú, <span class="cipher" id="cipher">lo hará otro.</span></h1>
-    <p>Kripta revisa tu infraestructura, tu código y a tu equipo antes de que lo haga alguien con peores intenciones.</p>
-    <a class="btn" href="#contacto">Solicitar una auditoría</a>
-  </div>
+      <div class="demo" aria-labelledby="demo-title">
+        <h2 id="demo-title">Atac controlat: prova-ho</h2>
+        <div class="login">
+          <label>Usuari <input value="admin" readonly></label>
+          <label>Contrasenya <input id="demo-pass" value="" readonly placeholder="…"></label>
+          <div class="demo-status" id="demo-status" role="status" aria-live="polite">Cap intent encara.</div>
+          <div class="meter" aria-hidden="true"><span id="demo-bar"></span></div>
+        </div>
+        <div class="demo-controls">
+          <button class="btn btn-main" id="demo-run">Llançar simulació</button>
+          <label class="toggle"><input type="checkbox" id="demo-protect" checked> Protecció activada (bloqueig als 5
+            intents)</label>
+        </div>
+        <p class="demo-note">Simulació al teu navegador. No ataca cap sistema real.</p>
+      </div>
+    </section>
 
-  <section id="servicios">
-    <h2>Qué auditamos</h2>
-    <div class="services">
-      <div><h3>Aplicaciones web</h3><p>Revisión de código y pruebas de intrusión sobre tu producto.</p></div>
-      <div><h3>Infraestructura</h3><p>Servidores, redes y servicios en la nube expuestos a internet.</p></div>
-      <div><h3>Cumplimiento</h3><p>ISO 27001, ENS y RGPD, con un plan de corrección priorizado.</p></div>
-      <div><h3>Formación</h3><p>Simulacros de phishing y talleres para tu plantilla.</p></div>
-    </div>
-  </section>
+    <!-- DE QUÈ VA -->
+    <section id="projecte" class="block">
+      <h2>De què va el projecte</h2>
+      <p class="lead">Una auditoria no és un atac: és un atac amb contracte. Això és el que fem i com ho fem.</p>
 
-  <section class="clients" id="clientes">
-    <h2>Proyectos recientes</h2>
-    <table>
-      <tr><th>Cliente</th><th>Contacto</th><th>Estado</th></tr>
-      <tr><td>Banco Ejemplo S.A.</td><td>laura.mora@bancoejemplo.test</td><td>En curso</td></tr>
-      <tr><td>Logística Norte</td><td>pau.vidal@logisticanorte.test</td><td>Informe entregado</td></tr>
-      <tr><td>Clínica Sol</td><td>marta.ruiz@clinicasol.test</td><td>Pendiente de firma</td></tr>
-    </table>
-  </section>
+      <div class="tabs" role="tablist" aria-label="Apartats del projecte">
+        <button role="tab" aria-selected="true" aria-controls="p-servei" id="t-servei">Què fem</button>
+        <button role="tab" aria-selected="false" aria-controls="p-metode" id="t-metode" tabindex="-1">Com
+          treballem</button>
+        <button role="tab" aria-selected="false" aria-controls="p-equips" id="t-equips" tabindex="-1">Equips</button>
+        <button role="tab" aria-selected="false" aria-controls="p-legal" id="t-legal" tabindex="-1">Marc legal</button>
+      </div>
 
-  <section id="contacto">
-    <h2>Cuéntanos qué necesitas</h2>
-    <form id="contactForm">
-      <div><label for="nombre">Nombre</label><input id="nombre" name="nombre" required></div>
-      <div><label for="email">Correo</label><input id="email" name="email" type="email" required></div>
-      <div><label for="texto">Mensaje</label><textarea id="texto" name="texto" rows="4"></textarea></div>
-      <button class="btn" type="submit">Enviar mensaje</button>
-      <div id="msg" role="status"></div>
-    </form>
-  </section>
-</main>
+      <div class="panel" id="p-servei" role="tabpanel" aria-labelledby="t-servei">
+        <div>
+          <h3>Trobem els forats abans que ho faci un atacant</h3>
+          <p>Provem la seguretat dels clients amb força bruta controlada, escaneig de ports i revisió de configuracions.
+            Després expliquem què hem trobat, quin risc suposa i com arreglar-ho.</p>
+          <p class="fill">Ens diferenciem d'altres empreses de forma que ens centrem més a ajudar empreses petites,
+            desactualitzades o noves que encara no tinguin un pla de seguretat bàsic amb un una metodologia comprensible
+            per client de forma que aquest entengui els errors que ha comés per que no els torni a repetir</p>
+        </div>
+        <ul class="facts">
+          <li><strong>Per a qui</strong> Empreses noves i empreses antigues sense revisar</li>
+          <li><strong>Què lliurem</strong> Informe amb riscos i pla de correcció</li>
+          <li><strong>Com</strong> Black, grey o white box segons el client</li>
+        </ul>
+      </div>
 
-<footer>© 2026 Kripta Auditorías S.L. · Barcelona</footer>
+      <div class="panel" id="p-metode" role="tabpanel" aria-labelledby="t-metode" hidden>
+        <ol class="steps">
+          <li><strong>Contracte i abast.</strong> Què es pot provar, quan i qui avisem si surt alguna cosa greu.</li>
+          <li><strong>Reconeixement i escaneig.</strong> Ports oberts, serveis i versions.</li>
+          <li><strong>Atac controlat.</strong> Força bruta amb límits i comptes de prova.</li>
+          <li><strong>Informe.</strong> Troballes ordenades per gravetat.</li>
+          <li><strong>Seguiment.</strong> Tornem a provar quan s'ha corregit.</li>
+        </ol>
+      </div>
 
-<script src="js/config.js"></script>
-<script>
-document.getElementById("contactForm").addEventListener("submit", function(e){
-  e.preventDefault();
-  // Demo: no se envía nada a ningún sitio
-  document.getElementById("msg").textContent = "Mensaje recibido. Te responderemos en 24 horas.";
-  this.reset();
-});
+      <div class="panel" id="p-equips" role="tabpanel" aria-labelledby="t-equips" hidden>
+        <dl class="teams">
+          <div class="t-red">
+            <dt>Red Team</dt>
+            <dd>Ataca amb permís per trobar debilitats. És on treballem nosaltres.</dd>
+          </div>
+          <div class="t-blue">
+            <dt>Blue Team</dt>
+            <dd>Defensa, detecta i respon als incidents.</dd>
+          </div>
+          <div class="t-purple">
+            <dt>Purple Team</dt>
+            <dd>Red i Blue treballen junts perquè la defensa millori.</dd>
+          </div>
+          <div class="t-white">
+            <dt>White Team</dt>
+            <dd>Posa les regles i vigila que tot sigui legal.</dd>
+          </div>
+        </dl>
+      </div>
 
-// Efecto de descifrado en el titular (se ejecuta una vez al cargar)
-(function(){
-  const el = document.getElementById("cipher");
-  const final = el.textContent;
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  const chars = "ABCDEF0123456789#$%&*+=?";
-  let i = 0;
-  const t = setInterval(function(){
-    el.textContent = final.split("").map(function(c, k){
-      return k < i || c === " " ? c : chars[Math.floor(Math.random()*chars.length)];
-    }).join("");
-    if (++i > final.length) { clearInterval(t); el.textContent = final; }
-  }, 60);
-})();
-</script>
+      <div class="panel" id="p-legal" role="tabpanel" aria-labelledby="t-legal" hidden>
+        <div>
+          <h3>Sense autorització, és un delicte</h3>
+          <p>Abans de tocar res firmem un contracte, un acord de confidencialitat i unes regles de compromís. Respectem
+            el RGPD i no modifiquem, esborrem ni copiem dades del client.</p>
+        </div>
+        <ul class="facts">
+          <li><strong>ISO 27001</strong> Marc de referència per gestionar la seguretat</li>
+          <li><strong>RGPD</strong> Protecció de dades dels clients</li>
+          <li><strong>Metodologies</strong> OWASP, PTES, NIST SP 800-115</li>
+        </ul>
+      </div>
+    </section>
+
+
+
+    <!-- QUÈ HE APRÈS -->
+    <section id="apres" class="block block-alt">
+      <h2>Què he après</h2>
+      <p class="lead">Aquí va el recorregut: cada fila és un tema. Omple-la amb el que has fet i descobert.</p>
+      <div class="learn">
+        <article class="learn-row">
+          <h3>Hacking ètic i legalitat</h3>
+          <p class="fill">En aquest projecte hem apres entre altres coses, la importancia de la existencia de les
+            empreses de hacking étic, com és el procés d'una auditoria, que ha de proporcionar la empresa client, equips
+            de ciberseguretat (Blue, Red i Purple Team) i sobre l'abast legal al hora de fer auditories.</p>
+          <span class="chip chip-done">Fet</span>
+        </article>
+        <article class="learn-row">
+          <h3>Xarxes i WiFi</h3>
+          <p class="fill">Respecte a les xarxes hem aprés la importancia de tenir els ports protegits, protocols
+            actualitzats, que és un Evil Twin i com un atacant por perjudicar la nostre pagina web a traves de la xarxa.
+          </p>
+          <span class="chip chip-done">Fet</span>
+        </article>
+        <article class="learn-row">
+          <h3>GitHub i secrets</h3>
+          <p class="fill">A GitHub hem apres moltes formes en las que els nostres repositoris poden es poden veure
+            vulnerabilitzats, per exemple, informació confidencial dins del codi o al log de commits, arxius ENV
+            accesibles per tothom o vulnerabilitats com el "Broken Acces Control".</p>
+          <span class="chip chip-done">Fet</span>
+        </article>
+        <article class="learn-row">
+          <h3>IA en ciberseguretat</h3>
+          <p class="fill">Respecte a la IA hem aprés com pot ser tant útil com contraproducent. La IA per una banda pot
+            ajudarte a fer un atac controlat per ajudarte a la hora de fer auditories i donar-te consells sobre quines
+            vulnerabilitats son les més greus i si s'haurien de prioritzar, donar-te consells sobre mesures de
+            seguretat, però s'ha de tenir en compte que un atacant també pot manipular la IA per que ajudi al atacant a
+            atacar la web, el programa etc, ja que, també hem apres a com manipular una IA per que doni respostes que no
+            està autoritzada a donar. </p>
+          <span class="chip chip-done">Fet</span>
+        </article>
+        <article class="learn-row">
+          <h3>Certificats (ISO 27001)</h3>
+          <p class="fill">Aquest certificat es el que demostra que una empresa gestiona la seguretat de forma
+            sistemàtica i ordenada: analitza riscos, aplica controls i els revisa, això dóna confiança als clients i
+            demostra que la empresa certificada treballa amb serietat i professionalitat, a més a més possibles clients
+            més específics demanen si o si que a la hora de rebre una auditoría la empresa auditora estigui certificada
+          </p>
+          <span class="chip chip-done">Fet</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="video" class="ping">
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/UTJk2ZGaxaA?si=lttXf4SRvsN6QYxE"
+        title="YouTube video player" frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </section>
+
+    <section id="videomfa" class="ping">
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/dCPbX1DR7k8?si=f9tziH03mmxJw9xP"
+        title="YouTube video player" frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </section>
+
+    <!-- QUÈ PUC APRENDRE -->
+    <section id="futur" class="block">
+      <h2>Què puc aprendre després</h2>
+      <p class="lead">El camí que ve, de menys a més.</p>
+      <ol class="path">
+        <li><strong>Practicar en laboratoris legals</strong><span>TryHackMe i laboratoris de Dockerlabs per entrenar
+            sense risc.</span></li>
+        <li><strong>Eines del dia a dia</strong><span>Aprendre més eines diferents a Nmap, BurpSuite per realitzar
+            auditories .</span></li>
+        <li><strong>Redacció</strong><span>Aprendre a com redactar informes de forma més professional.</span></li>
+        <li><strong>Analisis de malware</strong><span>Aprendre com identificar malwares ocults i com
+            afrontar-los.</span></li>
+        <li><strong>Especialització en Kali</strong><span>Investigar més a fons Kali Linux i familiaritzar-nos amb
+            l'entorn virtual.</span></li>
+      </ol>
+    </section>
+
+    <!-- EQUIP -->
+    <section id="equip" class="block block-end">
+      <h2>Qui som</h2>
+      <p class="lead">Marcos Bustamante i Sekou Diarra · IES Thos i Codina, Mataró · Projecte intermodular de hacking
+        ètic.</p>
+      <a class="btn btn-main" href="#inici">Torna a dalt</a>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>© 2026 Kripta. Projecte acadèmic.</span>
+    <span>Totes les proves es fan amb autorització.</span>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
+
 </html>
